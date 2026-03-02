@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+.app{
+    background: #fff;
+    padding: 40px 60px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+#number{
+    font-size: 4rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+.btns button{
+    background: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 2rem;
+}
+#reset{
+    margin-top: 30px;
+    height: 30px;
+    padding: 5px 30px;
+    background: rgb(232, 89, 89);
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.to-do{
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #ffffff;
+    background: purple;
+    padding: 20px 30px;
+}
+#to-Make{
+    width: 200px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    text-align: center;
+}
+.ul{
+    list-style: none;
+    margin-top: 20px;
+    cursor: pointer;
+    background: rebeccapurple;
+    padding: 10px 20px;
+}
+#Remove{
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+li:hover::after{
+    content: "X";
+    color: red;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.active{
+    text-decoration: line-through red;
+    
+}
+
